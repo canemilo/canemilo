@@ -14,7 +14,7 @@ Desarrollador en Málaga. Lo que más me gusta es **Java**, el acceso a datos y 
 ## `~/ tiempo_libre`
 
 - **Mis perros.** Son los que me pasean a mi.
-- **Viajar.** El comienzo es la parte más importante del recorrido.<<Platon>>
+- **Viajar.** El comienzo es la parte más importante del recorrido.<Platon>
 - **Yamaha Jog r 99**
 - **Rap|Techno**
 
